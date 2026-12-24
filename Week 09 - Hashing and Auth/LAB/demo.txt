@@ -1,0 +1,3 @@
+alice,$2b$12$aU8Kq2zNZDP7o601NNbCYOXmrbxzjhd0UuVkO.8fV18wOGO3MXMrC
+Jas,$2b$12$HzJWBnZtXTW5wCf5jUqbPu/vNkM8EpEQilbsvjcin.OvzgL2uxaHa
+carol,$2b$12$Z1xbmvieFiw3h.z5vbBCzuqe2wsY0hyacjdhXqNB8b3KYaQfHmWjO
