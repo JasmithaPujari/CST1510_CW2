@@ -1,0 +1,78 @@
+name,language,license_type,default_branch,open_issues,size,archived,created_at,updated_at
+cpython,Python,Other,main,9150,930352,False,2017-02-10T19:23:51Z,2026-12-23T10:33:22Z
+typeshed,Python,Other,main,407,35695,False,2015-03-05T04:51:28Z,2026-12-23T08:41:15Z
+mypy,Python,Other,master,3345,90459,False,2012-12-07T13:30:23Z,2026-12-23T05:59:53Z
+pymanager,Python,Other,main,22,988,False,2025-04-28T16:59:04Z,2026-12-23T02:06:29Z
+typing_extensions,Python,Other,main,14,2514,False,2022-05-19T13:12:25Z,2026-12-22T14:21:39Z
+pythondotorg,Python,Apache License 2.0,main,37,27930,False,2012-10-08T16:00:15Z,2026-12-21T18:58:47Z
+bench_runner,Python,"BSD 3-Clause ""New"" or ""Revised"" License",main,19,3584,False,2023-06-21T19:07:30Z,2026-12-21T18:50:56Z
+peps,reStructuredText,,main,55,48445,False,2013-10-08T13:27:12Z,2026-12-21T16:09:00Z
+python-docs-es,Python,Other,3.14,252,46512,False,2019-05-06T15:33:13Z,2026-12-21T02:09:11Z
+pyperformance,Python,MIT License,main,67,9983,False,2016-08-17T23:43:22Z,2026-12-20T03:19:34Z
+python-docs-fa,Python,Creative Commons Zero v1.0 Universal,3.15,6,42395,False,2025-02-10T00:01:14Z,2026-12-19T17:28:46Z
+python-docs-fr,Python,Other,3.15,2,65303,False,2017-05-22T20:40:58Z,2026-12-19T08:05:46Z
+python-docs-id,Python,Other,3.14,2,34894,False,2019-10-10T00:18:41Z,2026-12-19T07:03:17Z
+buildmaster-config,Python,MIT License,main,10,1085,False,2017-01-31T03:29:06Z,2026-12-18T17:20:44Z
+devguide,Python,Creative Commons Zero v1.0 Universal,main,129,3355,False,2016-07-22T17:48:56Z,2026-12-18T06:39:43Z
+packaging.python.org,Python,,main,95,94009,False,2014-01-15T05:37:10Z,2026-12-17T11:48:50Z
+bedevere,Python,Apache License 2.0,main,18,563,False,2017-04-07T18:15:00Z,2026-12-16T12:46:24Z
+core-workflow,Python,Apache License 2.0,main,9,334,False,2016-12-10T00:36:07Z,2026-12-16T12:46:24Z
+typing,Python,Other,main,237,4432,False,2014-09-29T16:54:42Z,2026-12-15T19:06:07Z
+importlib_resources,Python,,main,13,1142,False,2020-10-21T21:02:58Z,2026-12-15T15:23:59Z
+tzdata,Python,Other,master,6,714,False,2020-02-21T14:32:53Z,2026-12-12T10:01:09Z
+codespeed,Python,Other,main,14,3384,False,2019-02-22T10:53:30Z,2026-12-10T15:39:56Z
+blurb,Python,Other,main,4,315,False,2024-03-20T15:41:45Z,2026-12-09T12:13:26Z
+steering-council,Makefile,,main,9,219,False,2019-02-12T19:18:46Z,2026-12-09T05:25:23Z
+miss-islington,Python,Apache License 2.0,main,7,475,False,2017-09-05T17:06:04Z,2026-12-08T10:39:44Z
+python-docs-tr,Python,Other,3.15,57,7625,False,2021-12-18T13:34:26Z,2026-12-06T15:58:19Z
+python-insider-blog,Astro,,main,9,11535,False,2026-02-13T05:49:21Z,2026-12-06T00:49:01Z
+python-docs-de,Python,Other,3.15,0,41620,False,2026-09-08T17:28:15Z,2026-12-05T19:42:58Z
+python-docs-pl,Python,Other,3.15,4,118159,False,2019-12-10T23:37:12Z,2026-12-03T08:42:34Z
+python-docs-ja,Python,Other,3.15,0,231774,False,2017-06-11T13:33:21Z,2026-12-03T04:49:17Z
+python-docs-theme,CSS,Other,main,14,404,False,2017-06-04T21:14:32Z,2026-12-01T23:17:57Z
+cherry-picker,Python,Apache License 2.0,main,16,308,False,2019-05-30T20:49:46Z,2026-12-01T11:36:38Z
+docsbuild-scripts,Python,,main,9,507,False,2014-09-01T19:29:17Z,2026-12-01T09:29:06Z
+blurb_it,Python,Apache License 2.0,main,9,1022,False,2018-09-12T00:53:09Z,2026-12-01T09:28:43Z
+release-tools,Python,Other,main,32,1428,False,2016-09-05T18:25:11Z,2026-12-01T09:28:18Z
+docs-community,Makefile,Creative Commons Zero v1.0 Universal,main,21,2792,False,2021-04-16T18:19:40Z,2026-12-01T03:50:07Z
+psrt-ghsa-bot,Python,Other,main,9,247,False,2024-06-27T20:31:00Z,2026-11-29T21:07:38Z
+importlib_metadata,Python,,main,16,1802,False,2020-10-22T20:13:11Z,2026-11-24T09:08:58Z
+python-docs-zh-tw,Python,Other,3.15,49,1655636,False,2018-06-24T06:19:52Z,2026-11-22T22:10:19Z
+mypy_extensions,Python,Other,master,8,55,False,2019-01-14T23:37:26Z,2026-11-15T07:46:19Z
+editorial-board,HTML,,main,2,231,False,2024-01-08T23:57:46Z,2026-11-12T15:47:23Z
+prebuilt-cpython,Python,Other,main,4,62,False,2025-10-13T18:18:24Z,2026-11-09T18:32:11Z
+psf-salt,Hurl,MIT License,main,42,5891,False,2014-08-22T22:49:43Z,2026-11-09T17:13:05Z
+python-docs-pt-br,Python,Creative Commons Zero v1.0 Universal,main,18,267941,False,2017-06-22T21:33:42Z,2026-11-07T22:29:41Z
+library-fuzzers,Python,MIT License,main,19,29695,False,2025-11-17T10:16:26Z,2026-11-05T08:14:41Z
+pythoncapi-compat,C++,BSD Zero Clause License,main,0,593,False,2020-06-04T17:09:06Z,2026-11-04T22:03:42Z
+cpython-devcontainers,Dockerfile,MIT License,main,2,135,False,2024-09-23T17:42:22Z,2026-11-02T22:59:05Z
+planet,Python,,main,49,1313,False,2014-09-19T04:26:25Z,2026-11-02T09:37:27Z
+python-docs-bn-in,Makefile,Other,3.14,5,3844,False,2017-06-11T13:34:47Z,2026-10-21T02:54:12Z
+turtle-translations,Python,Other,main,2,251,False,2026-09-12T15:57:14Z,2026-10-17T23:04:04Z
+historic-python-materials,Python,,master,0,20969,False,2012-05-11T16:15:38Z,2026-10-05T07:29:43Z
+the-knights-who-say-ni,Python,Apache License 2.0,master,0,243,True,2016-03-28T16:39:27Z,2026-09-18T23:32:31Z
+pythontestdotnet,HTML,,master,0,6586,False,2016-06-02T21:42:55Z,2026-09-16T15:41:23Z
+community-starter-kit,Python,,master,3,225,False,2012-03-12T19:23:37Z,2026-09-09T01:53:00Z
+getpython3.com,CSS,,master,8,400,False,2011-09-28T12:30:52Z,2026-09-07T02:12:33Z
+webhook-mailer,Python,Apache License 2.0,main,3,87,False,2024-06-25T15:03:10Z,2026-08-27T10:33:00Z
+typed_ast,C,Other,master,1,1747,True,2016-02-16T22:40:09Z,2026-08-27T10:32:57Z
+tlsproxy,Python,,master,0,2,False,2016-06-18T16:26:09Z,2026-08-27T10:32:56Z
+speed.python.org,HTML,,master,0,26,True,2014-12-18T19:48:53Z,2026-08-27T10:32:54Z
+raspberryio,Python,Other,master,19,4649,True,2013-01-11T21:29:18Z,2026-08-27T10:32:52Z
+pythonineducation.org,HTML,Apache License 2.0,master,9,10534,False,2016-06-15T18:10:10Z,2026-08-27T10:32:51Z
+python-docs-uk,Makefile,Other,main,12,2068,False,2022-06-16T22:26:58Z,2026-08-27T10:32:47Z
+python-docs-ro,PowerShell,Other,3.13,0,5143,False,2025-03-04T12:45:13Z,2026-08-27T10:32:44Z
+python-docs-el,Python,Other,3.14,856,12569,False,2024-03-14T12:05:47Z,2026-08-27T10:32:36Z
+psfoutreach,Shell,,master,9,572,False,2012-08-31T15:19:30Z,2026-08-27T10:32:32Z
+psf-packages,HTML,,main,1,7455,False,2015-10-05T17:13:37Z,2026-08-27T10:32:31Z
+psf-docs,Python,,master,3,182,False,2012-05-06T14:19:20Z,2026-08-27T10:32:30Z
+psf-chef,Ruby,,master,1,8943,True,2012-05-21T02:31:56Z,2026-08-27T10:32:28Z
+pootle-python-org-backup,Python,,master,0,20549,True,2020-11-01T21:41:47Z,2026-08-27T10:32:27Z
+memory.python.org,Python,MIT License,main,9,2705,False,2025-06-21T21:12:24Z,2026-08-27T10:32:22Z
+docker-bpo,Python,Apache License 2.0,master,2,29,False,2017-02-26T20:47:20Z,2026-08-27T10:32:14Z
+discord-bot,Python,Apache License 2.0,main,4,11,False,2021-07-24T05:21:05Z,2026-08-27T10:32:14Z
+devinabox,Python,Apache License 2.0,master,6,54,False,2016-05-08T20:03:52Z,2026-08-27T10:32:13Z
+consul-operator,Go,,master,2,22,True,2017-08-05T21:57:14Z,2026-08-27T10:32:08Z
+core-sprint,Python,Creative Commons Zero v1.0 Universal,main,2,511,True,2020-08-07T20:19:04Z,2026-08-27T10:32:08Z
+buildbot,Python,,pydotorg,0,42115,True,2015-08-17T16:56:20Z,2026-08-27T10:32:04Z
+bpo-builder,Python,Apache License 2.0,master,5,35,True,2017-12-15T08:00:38Z,2026-08-27T10:32:03Z
