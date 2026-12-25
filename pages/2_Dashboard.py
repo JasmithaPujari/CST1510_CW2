@@ -7,47 +7,74 @@ import streamlit as st
 from app_model.db import connect_database
 from app_model.records import get_all_records
 from app_model.session import require_login
-#Which category has the highest average?
-st.set_page_config(page_title="Dashboard", layout="wide")
+
+st.set_page_config(page_title="WasteWise Dashboard", layout="wide")
 require_login()
 
-st.title("Dashboard")
+st.title("Household Food Waste Dashboard")
+st.write("Explore and compare household food waste per person across countries.")
+
 conn = connect_database()
-df = get_all_records(conn)
+try:
+    df = get_all_records(conn)
+except Exception:
+    st.info("Run `python load_data.py` in the terminal first.")
+    st.stop()
 conn.close()
 
 if df.empty:
     st.info("The database is empty. Run `python load_data.py` in the terminal first.")
     st.stop()
 
-# choose what to look at
-text_columns = list(df.select_dtypes(exclude="number").columns)
-number_columns = [c for c in df.select_dtypes("number").columns if c != "row_id"]
+#choose what to look at
+category = "country"
+value = "household_kg_per_person"
 
-category = st.sidebar.selectbox("Group by (text column)", text_columns)
-value = st.sidebar.selectbox("Measure (number column)", number_columns)
+#filter by year
+years = sorted(df["year"].dropna().unique())
+selected_years = st.sidebar.multiselect(
+    "Select year",
+    years,
+    default=years
+)
 
-# filter
-choices = sorted(df[category].dropna().unique())
-chosen = st.sidebar.multiselect(f"Show these {category} values", choices, default=choices)
-df = df[df[category].isin(chosen)].dropna(subset=[value])
+df = df[df["year"].isin(selected_years)]
+
+#filter by country
+countries = sorted(df["country"].dropna().unique())
+selected_countries = st.sidebar.multiselect(
+    "Select countries",
+    countries,
+    default=countries
+)
+
+df = df[df["country"].isin(selected_countries)]
+df = df.dropna(subset=[value])
 
 if df.empty:
-    st.warning("No rows match these filters.")
+    st.warning("No data matches your selected filters.")
     st.stop()
 
-# headline numbers
+#headline numbers
 c1, c2, c3 = st.columns(3)
-c1.metric("Rows", len(df))
-c2.metric(f"Average {value}", round(df[value].mean(), 2))
-c3.metric(f"Highest {value}", df[value].max())
 
-# charts
-left, right = st.columns(2)
-left.subheader(f"Rows per {category}")
-left.bar_chart(df[category].value_counts())
-right.subheader(f"Average {value} per {category}")
-right.bar_chart(df.groupby(category)[value].mean())
+c1.metric("Countries", df["country"].nunique())
+c2.metric("Average food waste", f"{df[value].mean():.2f} kg")
+c3.metric("Highest food waste", f"{df[value].max():.2f} kg")
 
-st.subheader(f"Every row: {value}")
-st.line_chart(df[value].reset_index(drop=True))
+#compare countries
+st.subheader("Household Food Waste by Country")
+country_data = df.groupby("country")[value].mean().sort_values(ascending=False)
+st.bar_chart(country_data)
+
+#compare years
+st.subheader("Household Food Waste by Year")
+year_data = df.groupby("year")[value].mean().sort_index()
+st.line_chart(year_data)
+
+#show the selected data
+st.subheader("Food Waste Data")
+st.dataframe(
+    df[["country", "country_code", "year", value]],
+    hide_index=True
+)
