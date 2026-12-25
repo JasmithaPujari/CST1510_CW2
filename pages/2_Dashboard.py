@@ -8,6 +8,24 @@ from app_model.db import connect_database
 from app_model.records import get_all_records
 from app_model.session import require_login
 
+VALUE = "household_kg_per_person"
+# ==================== CLASS ====================
+class FoodWasteData:
+    def __init__(self, df):
+        self.df = df 
+
+    def average(self):
+        return self.df[VALUE].mean()
+
+    def top_countries(self, n=10):
+        by_country = self.df.groupby("country")[VALUE].mean()
+        return by_country.sort_values(ascending=False).head(n)
+
+    def for_year(self, year):
+        rows = self.df[self.df["year"] == year]
+        return FoodWasteData(rows)
+
+
 st.set_page_config(page_title="WasteWise Dashboard", layout="wide")
 require_login()
 
