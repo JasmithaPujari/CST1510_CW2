@@ -3,7 +3,7 @@
 
 **A household food waste explorer for comparing how much food people waste in different countries.**
 
-[Demo Video](https://link-to-video) [Live App](https://wastewise-jasmitha.streamlit.app/Dashboard)
+[Live App](https://wastewise-jasmitha.streamlit.app/Dashboard)
 
 </div>
 
